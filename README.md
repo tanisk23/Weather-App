@@ -72,5 +72,3 @@ Learning Outcomes
 
 Tanisha Kumari
 -   GitHub: [Your GitHub Profile](https://github.com/tanisk23)
--   GitHub: [Your GitHub Profile](https://github.com/tanisk23)
-
